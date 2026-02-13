@@ -1,0 +1,24 @@
+.event-list {
+    max-height: 75vh; /* hauteur visible */
+    overflow-y: auto; /* scroll vertical */
+    padding-right: 10px; /* évite que la scrollbar chevauche le contenu */
+}
+
+/* Scrollbar moderne */
+.event-list::-webkit-scrollbar {
+    width: 8px;
+}
+
+.event-list::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.event-list::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+}
+
+.event-list::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4);
+}

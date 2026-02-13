@@ -1,0 +1,78 @@
+/* Conteneur centré */
+.signup-container {
+    width: 380px;
+    padding: 2.5rem;
+    background: rgba(255, 255, 255, 0.08); /* verre dépoli */
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+    color: white;
+
+    /* Centrage parfait */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Titre */
+.signup-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: white;
+}
+
+/* Champs */
+.signup-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.2rem;
+}
+
+.signup-field label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: white; /* 🔥 avant c’était noir → invisible */
+}
+
+.signup-field input {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.15); /* 🔥 transparent */
+    font-size: 15px;
+    color: white; /* 🔥 texte visible */
+    outline: none;
+}
+
+.signup-field input::placeholder {
+    color: rgba(255,255,255,0.6);
+}
+
+.signup-field input:focus {
+    border-color: #4da3ff;
+    background: rgba(255,255,255,0.25);
+    box-shadow: 0 0 0 2px rgba(77,163,255,0.4);
+}
+
+/* Bouton */
+.signup-btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #007bff, #00a8ff);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    margin-top: 1rem;
+    transition: 0.2s;
+}
+
+.signup-btn:hover {
+    transform: scale(1.03);
+    background: linear-gradient(90deg, #0094ff, #00c3ff);
+}
